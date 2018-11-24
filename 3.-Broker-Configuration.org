@@ -1,0 +1,44 @@
+# Endpoint
+
+The endpoint object contains all information that identify the topic/queue that is being connected and all the configurations. The endpoint object is therefore very specific and every broker type will define it's own implementation of `IEndpoint`.
+
+The `KafkaEndpoint` exposes the following parameters:
+* **Name** (inherited from `IEndpoint`): The name of the topic. This is set in the constructor.
+* **Serializer**  (inherited from `IEndpoint`): The `IMessageSerializer` to be used to serialize/deserialize the messages. The default is a `JsonMessageSerializer` setup with UTF-8 encoding.
+* **CommitOffsetEach**: Define the number of message processed before committing the offset to the server. The default value is 1 and it is the most reliable setup, at the cost of a reduced maximum throughput.
+* **PollTimeout**: The maximum time (in milliseconds, -1 to block indefinitely) within which the poll remain blocked waiting for messages. The default is 100 milliseconds.
+* **Configuration**: The `KafkaConfigurationDictionary` is forwarded as-is to the Confluent's Kafka client library (https://github.com/confluentinc/confluent-kafka-dotnet) that is internally used to communicate with Kafka. You can use this dictionary to configure and tweak pretty much every detail.
+
+```c#
+new KafkaEndpoint("silverback-examples-events")
+{
+    Configuration = new KafkaConfigurationDictionary
+    {
+        {"bootstrap.servers", "PLAINTEXT://kafka:9092"},
+        {"client.id", "ClientTest"},
+        {"retries", 0},
+        {"batch.num.messages", 1},
+        {"socket.blocking.max.ms", 1},
+        {"socket.nagle.disable", true},
+        {"queue.buffering.max.ms", 0},
+        {
+            "default.topic.config", new Dictionary<string, object>
+            {
+                {"acks", 0}
+            }
+        }
+    }
+}
+```
+
+# Outbound
+
+## Basic
+
+## Deferred
+
+# Inbound
+
+## Basic
+
+## Logged
