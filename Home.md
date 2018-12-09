@@ -6,6 +6,7 @@ Package | Description
 :-- | :--
 Core | It implements a very simple, yet very effective, publish/subscribe in-memory bus that can be used to decouple the software parts and easily implement a Domain Driven Design approach.
 Core.EntityFrameworkCore | Adds the ability to fire the domain events as part of the SaveChanges transaction.
+Core.Rx | Adds the possibility to create an Rx Observable over the internal bus.
 Integration | Contains the message broker and connectors abstraction. Inbound and outbound connectors can be attached to a message broker to either export some events/commands/messages to other microservices or react to the messages fired by other microservices in the same way as internal messages are handled.
 Integration.EntityFrameworkCore | Enables the creation of the inbound and outbound messages DbSet. This approach leads to fully transactional messaging, since the outbound messages are saved in the same transaction as the changes to the local data.
 Integration.Kafka | An implementation of Silverback.Integration for the popular Apache Kafka message broker. It internally uses the Confluent.Kafka client.
