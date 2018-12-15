@@ -1,1 +1,1 @@
-_Copyright (c) 2018 Sergio Aquilini_
+Copyright (c) 2018 Sergio Aquilini
