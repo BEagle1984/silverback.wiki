@@ -14,7 +14,7 @@ public void ConfigureServices(IServiceCollection services)
 
 ## Creating the Message model
 
-First of all we need to create a message class. All you need to do is to implement the empty `IMessage` interface (or derived interfaces, more about this in the [Message Types](https://github.com/BEagle1984/silverback/wiki/2.-Message-Types) page).
+First of all we need to create a message class. All you need to do is to implement the empty `IMessage` interface (or derived interfaces, more about this in the [Message Types](/BEagle1984/silverback/wiki/Message-Types) page).
 
 ```c#
 using Silverback.Messaging.Messages;
