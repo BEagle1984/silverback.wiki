@@ -1,6 +1,6 @@
 [Home](/BEagle1984/silverback/wiki) 
 ***
-Quickstart
+**Quickstart**
   * [Key Concepts](/BEagle1984/silverback/wiki/Key-Concepts)
   * [Using the Bus](/BEagle1984/silverback/wiki/Using-the-Bus)
   * [Message Types](/BEagle1984/silverback/wiki/Message-Types)
@@ -9,7 +9,7 @@ Quickstart
   * [Translating Messages](/BEagle1984/silverback/wiki/Translating-Messages)
   * [Rx.NET](/BEagle1984/silverback/wiki/Rx.NET)
 ***
-Broker Configuration Explained
+**Broker Configuration Explained**
   * [Endpoint](/BEagle1984/silverback/wiki/Endpoint)
   * [Outbound Connector](/BEagle1984/silverback/wiki/Outbound-Connector)
   * [Inbound Connector](/BEagle1984/silverback/wiki/Inbound-Connector)
