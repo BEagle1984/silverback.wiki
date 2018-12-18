@@ -1,7 +1,7 @@
 # Examples solution
 A solution containing a few examples can be found [here](/BEagle1984/silverback/tree/develop/samples/Examples).
 
-It contains a sample consumer (`Silverback.Examples.ConsumerA`) and a sample producer (`Silverback.Examples.Main`) implementing several sample use cases. Just run both console applications to see the samples in action.
+It includes a sample consumer (`Silverback.Examples.ConsumerA`) and a sample producer (`Silverback.Examples.Main`) implementing several common use cases. Just run both console applications to see the samples in action.
 
 # Running Kafka on the local machine
 Of course you need a running Kafka instance for the samples to work. Follow the instructions in this chapter to quickly setup a local Kafka cluster (requires Docker).
