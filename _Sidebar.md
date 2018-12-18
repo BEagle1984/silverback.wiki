@@ -12,3 +12,4 @@
   * [Outbound Connector](/BEagle1984/silverback/wiki/Outbound-Connector)
   * [Inbound Connector](/BEagle1984/silverback/wiki/Inbound-Connector)
   * [Multiple Configurations](/BEagle1984/silverback/wiki/Multiple-Configurations)
+* [Examples](/BEagle1984/silverback/wiki/Examples)
