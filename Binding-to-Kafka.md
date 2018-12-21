@@ -1,5 +1,5 @@
 To add Kafka we need to reference **Silverback.Integration.Kafka**, add the broker to the DI and then configure the connected endpoints. 
-There are of course many more configurations and possibilities than what's shown in the following code snippet. Some details are given in the dedicated [Broker Configuration]/BEagle1984/silverback/wiki/Broker-Configuration) page.
+There are of course many more configurations and possibilities than what's shown in the following code snippet. Some details are given in the dedicated [Broker Configuration](/BEagle1984/silverback/wiki/Broker-Configuration) page.
 
 ```c#
 public void ConfigureServices(IServiceCollection services)
