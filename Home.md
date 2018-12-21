@@ -11,4 +11,4 @@ Integration | Contains the message broker and connectors abstraction. Inbound an
 Integration.EntityFrameworkCore | Enables the creation of the inbound and outbound messages DbSet. This approach leads to fully transactional messaging, since the outbound messages are saved in the same transaction as the changes to the local data.
 Integration.Kafka | An implementation of Silverback.Integration for the popular Apache Kafka message broker. It internally uses the Confluent.Kafka client.
 
-Have a look at the [Quickstart](/BEagle1984/silverback/wiki/Quickstart) to see how simple it is to start working with it and how much you can achieve with very few lines of code.
+Have a look at the quickstart to see how simple it is to start working with it and how much you can achieve with very few lines of code.
