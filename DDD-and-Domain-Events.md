@@ -1,4 +1,4 @@
-A domain entity has to implement the `IDomainEntity` interface (or you can just extend the `Silverback.Domain.Entity` class).
+To allow publishing the domain events through Silberback, the domain entities have to implement the `IDomainEntity` interface. Alternatively you can just extend the `Silverback.Domain.Entity` class.
 
 ```c#
 using Silverback.Domain;
