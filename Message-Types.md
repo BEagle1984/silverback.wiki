@@ -1,6 +1,13 @@
-# Internal Messages
+A hierarchy of interfaces exists to help specify the meaning of each message and support different use cases (e.g. CQRS).
 
-A hierarchy of interfaces exists to help specify the meaning of each message and support different use cases (e.g. CQRS). 
+The _internal messages_ are being sent through the internal in-memory bus and don't leave the service scope, while the _integration messages_ are those messages exchanged between different microservices, through a message broker like Apache Kafka.
+
+Event though strongly suggested, it's not mandatory to use the proposed hierarchy and everything can be achieved implementing just `IMessage` and/or `IIntegrationMessage` and using the generic `IPublisher` to publish them.
+Note that `IIntegrationMessage` implements `IMessage`, obviously.
+
+In the following chapters you will find an overview of the different message types and their meaning.
+
+# Internal Messages
 
 ## Events
 
@@ -60,8 +67,6 @@ public async Task<MyResult> DoWork()
 ```
 
 # Integration messages
-
-The term _Integration Messages_ in our context indicates those messages exchanged between different microservices, through a message broker like Apache Kafka.
 
 The `IIntegrationMessage` interface identifies those messages that are either published to the message broker or received through it. Only messages implementing `IIntegrationMessage` can be routed through the outbound connectors.
 Only two derived types exists: events and commands.
