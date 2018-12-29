@@ -26,7 +26,7 @@ public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints)
             {
                 ...
             })
-        .Connect();
+        .Broker.Connect();
 ```
 
 # Deferred
@@ -58,7 +58,7 @@ public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints, JobSc
             {
                 ...
             })
-        .Connect();
+        .Broker.Connect();
 
     // Scheduling the OutboundQueueWorker using a poor-man scheduler
     jobScheduler.AddJob("outbound-queue-worker", TimeSpan.FromMilliseconds(100),
