@@ -3,11 +3,24 @@ Alternatively the package _Silverback.Integration.Configuration_ can be used to 
 To do so the startup code has to be slightly adapted as follows.
 
 ```c#
-public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints)
+public Startup(IConfiguration configuration)
+{
+   Configuration = configuration;
+}
+
+public IConfiguration Configuration { get; }
+
+public void ConfigureServices(IServiceCollection services)
+{
+   ...
+}
+
+public void Configure(IApplicationBuilder app, IBrokerEndpointsConfigurationBuilder endpoints)
 {
     endpoints
-        .ReadConfig(...)
+        .ReadConfig(Configuration, app.ApplicationServices)
         .Connect();
+}
 ```
 
 And here is an example of configuration in the appsettings.json file:
