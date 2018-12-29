@@ -46,9 +46,23 @@ public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints)
                     ClientId = "order-service-1"
                 }
             })
-        .Connect();
+        Broker.Connect();
 ```
 
 `AddInbound` is used to automatically relay the incoming messages to the internal bus and they can therefore be subscribed as seen in the previous chapters.
 
 `AddOutbound` works the other way around and subscribes to the internal bus to forward the integration messages to the message broker.
+
+# Graceful shutdown
+
+It is important to properly close the Consumers before exiting. The offsets have to be committed and the broker has to be notified (it will then proceed to reassign the partitions as needed).
+
+```c#
+public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints, IApplicationLifetime appLifetime)
+{
+    endpoints
+        ...
+        Broker.Connect();
+
+    appLifetime.ApplicationStopping.Register(() => endpoints.Broker.Disconnect());
+```
