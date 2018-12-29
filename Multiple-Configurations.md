@@ -21,6 +21,6 @@ protected override void Configure(IBrokerEndpointsConfigurationBuilder endpoints
         .AddInbound(CreateConsumerEndpoint("order-events"))
         // The following inbound endpoint will use a basic InboundConnector instead of the default LoggedInboundConnector
         .AddInbound<InboundConnector>(CreateConsumerEndpoint("legacy-messages"))
-        .Connect();
+        .Broker.Connect();
 }
 ```
