@@ -34,6 +34,8 @@ And here is an example of configuration in the appsettings.json file:
           "Type": "KafkaConsumerEndpoint",
           "Name": "catalog-events",
           "Configuration": {
+            "BootstrapServers": "PLAINTEXT://kafka:9092",
+            "ClientId": "basket-service"
             "AutoOffsetReset": "Earliest"
           }
         },
@@ -58,7 +60,11 @@ And here is an example of configuration in the appsettings.json file:
         "MessageType": "IIntegrationEvent",
         "Endpoint": {
           "Type": "KafkaProducerEndpoint",
-          "Name": "basket-events"
+          "Name": "basket-events",
+          "Configuration": {
+            "BootstrapServers": "PLAINTEXT://kafka:9092",
+            "ClientId": "basket-service"
+          }
         }
       }
     ]
