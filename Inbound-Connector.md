@@ -24,7 +24,7 @@ public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints)
             {
                 ...
             })
-        .Connect();
+        .Broker.Connect();
 ```
 
 ## Logged
@@ -53,7 +53,7 @@ public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints)
             {
                 ...
             })
-        .Connect();
+        .Broker.Connect();
 ```
 
 ## Error Handling
@@ -83,7 +83,7 @@ protected override void Configure(IBrokerEndpointsConfigurationBuilder endpoints
                         ...
                     }
                 )))
-        .Connect();
+        .Broker.Connect();
 
 }
 ```
