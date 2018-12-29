@@ -30,19 +30,16 @@ ReuseConsumer | If set to `true` it will reuse an instance of the `Confluent.Kaf
 ```c#
 new KafkaEndpoint("silverback-examples-events")
 {
-    Configuration = new KafkaConfigurationDictionary
-    {
-        ConsumerThreads = 3,
-        Configuration = new Confluent.Kafka.ConsumerConfig
-        {
-            BootstrapServers = "PLAINTEXT://kafka:9092",
-            ClientId = "ClientTest",
-            GroupId = "advanced-silverback-consumer",
-            EnableAutoCommit = false,
-            AutoCommitIntervalMs = 5000,
-            StatisticsIntervalMs = 60000,
-            AutoOffsetReset = Confluent.Kafka.AutoOffsetResetType.Earliest
-        }
+     ConsumerThreads = 3,
+     Configuration = new Confluent.Kafka.ConsumerConfig
+     {
+         BootstrapServers = "PLAINTEXT://kafka:9092",
+         ClientId = "ClientTest",
+         GroupId = "advanced-silverback-consumer",
+         EnableAutoCommit = false,
+         AutoCommitIntervalMs = 5000,
+         StatisticsIntervalMs = 60000,
+         AutoOffsetReset = Confluent.Kafka.AutoOffsetResetType.Earliest
     }
 }
 ```
