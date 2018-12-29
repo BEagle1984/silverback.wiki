@@ -19,7 +19,7 @@ public void Configure(IApplicationBuilder app, IBrokerEndpointsConfigurationBuil
 {
     endpoints
         .ReadConfig(Configuration, app.ApplicationServices)
-        .Connect();
+        .Broker.Connect();
 }
 ```
 
