@@ -46,7 +46,7 @@ public void Configure(..., IBrokerEndpointsConfigurationBuilder endpoints)
                     ClientId = "order-service-1"
                 }
             })
-        Broker.Connect();
+        .Broker.Connect();
 ```
 
 `AddInbound` is used to automatically relay the incoming messages to the internal bus and they can therefore be subscribed as seen in the previous chapters.
