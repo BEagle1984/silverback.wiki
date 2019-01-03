@@ -13,4 +13,5 @@
   * [Inbound Connector](/BEagle1984/silverback/wiki/Inbound-Connector)
   * [Multiple Configurations](/BEagle1984/silverback/wiki/Multiple-Configurations)
   * [External Configuration](/BEagle1984/silverback/wiki/External-Configuration)
+  * [Kafka Partitioning](/BEagle1984/silverback/wiki/Kafka-Partitioning)
 * [Samples](/BEagle1984/silverback/wiki/Samples)
