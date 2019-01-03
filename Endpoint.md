@@ -31,7 +31,7 @@ Used for inbound endpoints, exposes the following properties:
 
 Property | Description
 :-- | :--
-Name | _(inherited from `IEndpoint`)_ The name of the topic. This is set in the constructor.
+Names | The name of the topics (multiple ones can be specified). This is set in the constructor.
 Serializer | _(inherited from `IEndpoint`)_ The `IMessageSerializer` to be used to serialize/deserialize the messages. The default is a `JsonMessageSerializer` using UTF-8 encoding.
 Configuration | An instance of `Confluent.Kafka.ConsumerConfig`. See [confluent-kafka-dotnet project](https://github.com/confluentinc/confluent-kafka-dotnet) for details.
 CommitOffsetEach | Defines the number of message processed before committing the offset to the server. The most reliable level is 1 but it reduces throughput.
@@ -39,7 +39,7 @@ ConsumerThreads | The amount of threads to be started to consumer the endpoint. 
 ReuseConsumer | If set to `true` it will reuse an instance of the `Confluent.Kafka.Consumer` with the same settings when possible, actually using the same consumer to subscribe to multiple topics. The default value is `false` and it means that a connection will be opened per each consumer or inbound connector. Note that it is not possible to set this to `true` while `ConsumerThread` is set to a value greater than 1.
 
 ```c#
-new KafkaConsumerEndpoint("silverback-examples-events")
+new KafkaConsumerEndpoint("silverback-examples-events", "silverback-examples-something")
 {
      ConsumerThreads = 3,
      Configuration = new Confluent.Kafka.ConsumerConfig
