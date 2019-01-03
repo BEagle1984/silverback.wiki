@@ -1,5 +1,5 @@
-To add Kafka we need to reference **Silverback.Integration.Kafka**, add the broker to the DI and then configure the connected endpoints. 
-There are of course many more configurations and possibilities than what's shown in the following code snippet. Some details are given in the dedicated [Broker Configuration](/BEagle1984/silverback/wiki/Broker-Configuration) page.
+To connect Silverback to a message broker we need a reference to **Silverback.Integration**, plus the concrete implementation (**Silverback.Integration.Kafka** in this example). we can then add the broker to the DI and configure the connected endpoints. 
+The following example is very simple and there are of course many more configurations and possibilities. Some more details are given in the dedicated [Broker Configuration](/BEagle1984/silverback/wiki/Broker-Configuration) page.
 
 ```c#
 public void ConfigureServices(IServiceCollection services)
