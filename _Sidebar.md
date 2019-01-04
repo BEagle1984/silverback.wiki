@@ -4,7 +4,7 @@
   * [Using the Bus](/BEagle1984/silverback/wiki/Using-the-Bus)
   * [Message Types](/BEagle1984/silverback/wiki/Message-Types)
   * [DDD and Domain Events](/BEagle1984/silverback/wiki/DDD-and-Domain-Events)
-  * [Binding to Kafka](/BEagle1984/silverback/wiki/Binding-to-Kafka)
+  * [Connecting a Message Broker (Kafka)](/BEagle1984/silverback/wiki/Connecting-a-Message-Broker)
   * [Translating Messages](/BEagle1984/silverback/wiki/Translating-Messages)
   * [Rx.NET](/BEagle1984/silverback/wiki/Rx.NET)
 * Broker Configuration Explained
